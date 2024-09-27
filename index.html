@@ -1,119 +1,244 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Agencia de Viajes</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
-</head>
-<body>
-  <header class="header">
-    <div class="logo-container">
-      <img src="https://via.placeholder.com/100x100" alt="Logo" class="logo">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agencia de Viajes</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      href="https://via.placeholder.com/32x32"
+      type="image/png"
+    />
+    <!-- Favicon -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <img src="https://via.placeholder.com/100x100" alt="Logo" class="logo" />
       <h1 class="logo-text">Agencia de Viajes</h1>
-    </div>
-  </header>
+    </header>
 
-  <section class="hero">
-    <h2>Descubre el mundo con nosotros</h2>
-    <p class="hero-subtitle">Tu aventura comienza aquí</p>
-  </section>
+    <section class="hero">
+      <h2>Descubre el mundo con nosotros</h2>
+      <p class="hero-subtitle">Tu aventura comienza aquí</p>
+    </section>
 
-  <section id="about" class="about">
-    <h2>Sobre Nosotros</h2>
-    <p>Somos una agencia comprometida a ofrecerte las mejores experiencias de viaje.</p>
-  </section>
+    <section id="about" class="about">
+      <h2>Sobre Nosotros</h2>
+      <p>
+        Somos una agencia comprometida a ofrecerte las mejores experiencias de
+        viaje.
+      </p>
+    </section>
 
-  <section id="services" class="services">
-    <h2>Servicios</h2>
-    <div class="services-container">
-      <div class="service-item">
-        <div class="image-container">
-          <img src="https://via.placeholder.com/300x200" alt="Paquetes de Viaje" class="service-image">
+    <section id="services" class="services">
+      <h2>Servicios</h2>
+      <div class="services-container">
+        <div class="service-item">
+          <div class="image-container">
+            <img
+              src="https://via.placeholder.com/300x200"
+              alt="Paquetes de Viaje"
+              class="service-image"
+            />
+          </div>
+          <div class="service-content">
+            <h3><i class="fas fa-umbrella-beach"></i> Paquetes de Viaje</h3>
+            <p>
+              Explora nuestros paquetes diseñados para que vivas unas vacaciones
+              inolvidables.
+            </p>
+          </div>
         </div>
-        <div class="service-content">
-          <h3><i class="fas fa-umbrella-beach"></i> Paquetes de Viaje</h3>
-          <p>Explora nuestros paquetes diseñados para que vivas unas vacaciones inolvidables.</p>
+        <div class="service-item">
+          <div class="image-container">
+            <img
+              src="https://via.placeholder.com/300x200"
+              alt="Reservas de Hoteles"
+              class="service-image"
+            />
+          </div>
+          <div class="service-content">
+            <h3><i class="fas fa-hotel"></i> Reservas de Hoteles</h3>
+            <p>Te ofrecemos las mejores opciones de hoteles al mejor precio.</p>
+          </div>
+        </div>
+        <div class="service-item">
+          <div class="image-container">
+            <img
+              src="https://via.placeholder.com/300x200"
+              alt="Excursiones y Tours"
+              class="service-image"
+            />
+          </div>
+          <div class="service-content">
+            <h3><i class="fas fa-map-signs"></i> Excursiones y Tours</h3>
+            <p>
+              Vive las mejores experiencias con nuestras excursiones y tours
+              guiados.
+            </p>
+          </div>
         </div>
       </div>
-      <div class="service-item">
-        <div class="image-container">
-          <img src="https://via.placeholder.com/300x200" alt="Reservas de Hoteles" class="service-image">
-        </div>
-        <div class="service-content">
-          <h3><i class="fas fa-hotel"></i> Reservas de Hoteles</h3>
-          <p>Te ofrecemos las mejores opciones de hoteles al mejor precio.</p>
-        </div>
-      </div>
-      <div class="service-item">
-        <div class="image-container">
-          <img src="https://via.placeholder.com/300x200" alt="Excursiones y Tours" class="service-image">
-        </div>
-        <div class="service-content">
-          <h3><i class="fas fa-map-signs"></i> Excursiones y Tours</h3>
-          <p>Vive las mejores experiencias con nuestras excursiones y tours guiados.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="destinations" class="destinations">
-    <div class="carousel">
-      <div class="carousel-item">
-        <img src="https://via.placeholder.com/1920x600?text=Destino+1" alt="Destino 1">
-        <div class="overlay">
-          <h2 class="carousel-title">TOKYO</h2>
+    <section id="destinations" class="destinations">
+      <div class="carousel">
+        <div class="carousel-item">
+          <img
+            src="https://via.placeholder.com/1920x600?text=Destino+1"
+            alt="Destino 1"
+          />
+          <div class="overlay">
+            <h2 class="carousel-title">TOKYO</h2>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="https://via.placeholder.com/1920x600?text=Destino+2"
+            alt="Destino 2"
+          />
+          <div class="overlay">
+            <h2 class="carousel-title">ROMA</h2>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="https://via.placeholder.com/1920x600?text=Destino+3"
+            alt="Destino 3"
+          />
+          <div class="overlay">
+            <h2 class="carousel-title">PARIS</h2>
+          </div>
         </div>
       </div>
-      <div class="carousel-item">
-        <img src="https://via.placeholder.com/1920x600?text=Destino+2" alt="Destino 2">
-        <div class="overlay">
-          <h2 class="carousel-title">ROMA</h2>
+    </section>
+
+    <section id="packages" class="packages">
+      <h2>Precios y Paquetes</h2>
+      <div class="services-container">
+        <div class="service-item">
+          <div class="image-container">
+            <img
+              src="https://via.placeholder.com/300x200"
+              alt="Escapada Romántica"
+              class="service-image"
+            />
+          </div>
+          <div class="service-content">
+            <h3>Escapada Romántica</h3>
+            <p>Desde $5,999 MXN</p>
+            <p>Incluye hospedaje, cena y tour.</p>
+          </div>
+        </div>
+        <div class="service-item">
+          <div class="image-container">
+            <img
+              src="https://via.placeholder.com/300x200"
+              alt="Aventura Familiar"
+              class="service-image"
+            />
+          </div>
+          <div class="service-content">
+            <h3>Aventura Familiar</h3>
+            <p>Desde $8,499 MXN</p>
+            <p>Incluye actividades para niños, hospedaje y tours.</p>
+          </div>
+        </div>
+        <div class="service-item">
+          <div class="image-container">
+            <img
+              src="https://via.placeholder.com/300x200"
+              alt="Viaje Cultural"
+              class="service-image"
+            />
+          </div>
+          <div class="service-content">
+            <h3>Viaje Cultural</h3>
+            <p>Desde $7,299 MXN</p>
+            <p>Incluye entradas a museos, hospedaje y tours.</p>
+          </div>
         </div>
       </div>
-      <div class="carousel-item">
-        <img src="https://via.placeholder.com/1920x600?text=Destino+3" alt="Destino 3">
-        <div class="overlay">
-          <h2 class="carousel-title">PARIS</h2>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contacta a un agente</h2>
+      <a href="#" class="cta-button"
+        >Reservar Ahora <i class="fas fa-plane"></i
+      ></a>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+      <h2>Testimonios</h2>
+      <div class="testimonial-carousel">
+        <div class="testimonial-item">
+          <img
+            src="https://via.placeholder.com/100"
+            alt="Cliente 1"
+            class="testimonial-img"
+          />
+          <p>“Increíble experiencia, todo fue perfecto.”</p>
+          <h3>Juan Pérez</h3>
+        </div>
+        <section id="testimonials" class="testimonials">
+          <h2>Testimonios</h2>
+          <div class="testimonial-carousel">
+            <div class="testimonial-item">
+              <img
+                src="https://via.placeholder.com/100"
+                alt="Cliente 1"
+                class="testimonial-img"
+              />
+              <p>“Increíble experiencia, todo fue perfecto.”</p>
+              <h3>Juan Pérez</h3>
+            </div>
+            <div class="testimonial-item">
+              <img
+                src="https://via.placeholder.com/100"
+                alt="Cliente 2"
+                class="testimonial-img"
+              />
+              <p>“Gracias a la agencia tuve las mejores vacaciones.”</p>
+              <h3>Ana Gómez</h3>
+            </div>
+            <div class="testimonial-item">
+              <img
+                src="https://via.placeholder.com/100"
+                alt="Cliente 3"
+                class="testimonial-img"
+              />
+              <p>“Servicio excelente y destinos maravillosos.”</p>
+              <h3>Carlos Ruiz</h3>
+            </div>
+          </div>
+        </section>
+        <div class="testimonial-item">
+          <img
+            src="https://via.placeholder.com/100"
+            alt="Cliente 3"
+            class="testimonial-img"
+          />
+          <p>“Servicio excelente y destinos maravillosos.”</p>
+          <h3>Carlos Ruiz</h3>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="contact" class="contact">
-    <h2>Contacta a un agente</h2>
-    <a href="#" class="cta-button">Reservar Ahora <i class="fas fa-plane"></i></a>
-  </section>
+    <footer class="footer">
+      <p>&copy; 2024 Agencia de Viajes. Todos los derechos reservados.</p>
+    </footer>
 
-  <section id="testimonials" class="testimonials">
-    <h2>Testimonios</h2>
-    <div class="testimonial-carousel">
-      <div class="testimonial-item">
-        <img src="https://via.placeholder.com/100" alt="Cliente 1" class="testimonial-img">
-        <p>“Increíble experiencia, todo fue perfecto.”</p>
-        <h3>Juan Pérez</h3>
-      </div>
-      <div class="testimonial-item">
-        <img src="https://via.placeholder.com/100" alt="Cliente 2" class="testimonial-img">
-        <p>“Gracias a la agencia tuve las mejores vacaciones.”</p>
-        <h3>Ana Gómez</h3>
-      </div>
-      <div class="testimonial-item">
-        <img src="https://via.placeholder.com/100" alt="Cliente 3" class="testimonial-img">
-        <p>“Servicio excelente y destinos maravillosos.”</p>
-        <h3>Carlos Ruiz</h3>
-      </div>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <p>&copy; 2024 Agencia de Viajes. Todos los derechos reservados.</p>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>
