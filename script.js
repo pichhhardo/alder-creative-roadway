@@ -1,4 +1,5 @@
 $(document).ready(function(){
+  // Inicializar carrusel principal
   $('.carousel').slick({
     dots: true,
     infinite: true,
@@ -9,6 +10,7 @@ $(document).ready(function(){
     autoplaySpeed: 3000,
   });
 
+  // Inicializar carrusel de testimonios
   $('.testimonial-carousel').slick({
     dots: true,
     infinite: true,
@@ -18,4 +20,4 @@ $(document).ready(function(){
     autoplay: true,
     autoplaySpeed: 3000,
   });
-});
+}); 
