@@ -1,6 +1,16 @@
-// scripts.js
+// script.js
 $(document).ready(function(){
   $('.carousel').slick({
+    dots: true,
+    infinite: true,
+    speed: 500,
+    slidesToShow: 1,
+    slidesToScroll: 1,
+    autoplay: true,
+    autoplaySpeed: 3000,
+  });
+
+  $('.testimonial-carousel').slick({
     dots: true,
     infinite: true,
     speed: 500,

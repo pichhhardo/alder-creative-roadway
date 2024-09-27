@@ -1,14 +1,14 @@
-/* styles.css */
+/* style.css */
 body {
   font-family: 'Poppins', sans-serif;
   margin: 0;
   padding: 0;
-  color: #333333;
+  color: #333;
 }
 
 .header {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
   padding: 20px;
   background-color: #FF6F61;
@@ -20,31 +20,26 @@ body {
   font-size: 2em;
 }
 
-.nav a {
-  color: white;
-  text-decoration: none;
-  margin-left: 20px;
-  font-weight: bold;
-  transition: color 0.3s;
-}
-
-.nav a:hover {
-  color: #ffdede;
-}
-
 .hero {
   background: url('https://via.placeholder.com/1600x600?text=Imagen+Destacada') no-repeat center center/cover;
   height: 400px;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
   color: white;
+  text-align: center;
 }
 
 .hero h2 {
   font-family: 'DM Serif Display', serif;
   font-size: 3em;
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-subtitle {
+  font-size: 1.5em;
+  margin-top: 10px;
 }
 
 .about, .services, .testimonials, .contact {
@@ -65,7 +60,7 @@ body {
 }
 
 .service-item {
-  background-color: #ffffff;
+  background-color: #fff;
   padding: 20px;
   border-radius: 10px;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
@@ -73,29 +68,66 @@ body {
   text-align: left;
 }
 
+.destinations {
+  width: 100%;
+  margin: 0 auto;
+}
+
 .carousel {
-  max-width: 1000px;
+  max-width: 100%;
   margin: 0 auto;
 }
 
 .carousel-item {
   position: relative;
+  width: 100%;
 }
 
 .carousel-item img {
   width: 100%;
-  border-radius: 10px;
+  height: 600px;
+  object-fit: cover;
+  border-radius: 0;
 }
 
 .overlay {
   position: absolute;
-  bottom: 20px;
-  left: 20px;
-  background-color: rgba(0, 0, 0, 0.5);
-  color: white;
-  padding: 10px 20px;
-  border-radius: 5px;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* Filtro oscuro con opacidad al 50% */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carousel-title {
   font-family: 'DM Serif Display', serif;
+  font-size: 8em;
+  color: #ffffff;
+  text-transform: uppercase;
+  text-align: center;
+  z-index: 2;
+}
+
+.testimonial-carousel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.testimonial-item {
+  text-align: center;
+}
+
+.testimonial-img {
+  border-radius: 50%;
+  margin-bottom: 10px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .cta-button {
@@ -142,5 +174,9 @@ body {
 
   .hero {
     height: 300px;
+  }
+
+  .testimonial-carousel {
+    flex-direction: column;
   }
 }
