@@ -1,72 +1,87 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <!-- 
-      This is an HTML comment
-      You can write text in a comment and the content won't be visible in the page
-    -->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agencia de Viajes</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+</head>
+<body>
+  <header class="header">
+    <div class="logo-container">
+      <h1 class="logo-text">Agencia de Viajes</h1>
+    </div>
+    <nav class="nav">
+      <a href="#about">Sobre Nosotros</a>
+      <a href="#services">Servicios</a>
+      <a href="#testimonials">Testimonios</a>
+      <a href="#contact">Contacto</a>
+    </nav>
+  </header>
 
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" href="https://glitch.com/favicon.ico" />
+  <section class="hero">
+    <h2>Descubre el mundo con nosotros</h2>
+  </section>
 
-    <!--
-      This is the page head - it contains info the browser uses
-      Like the title, which appears on the browser tab but not inside the page
-      Further down you'll see the content that displays in the page
-    -->
-    <title>Hello World!</title>
+  <section id="about" class="about">
+    <h2>Sobre Nosotros</h2>
+    <p>Somos una agencia comprometida a ofrecerte las mejores experiencias de viaje.</p>
+  </section>
 
-    <!-- The website stylesheet -->
-    <link rel="stylesheet" href="/style.css" />
-
-    <!-- The website JavaScript file -->
-    <script src="/script.js" defer></script>
-  </head>
-  <body>
-    <!--
-      The body includes the content you see in the page
-      Each element is defined using tags, like this <div></div>
-      The attributes like class="wrapper" let us style elements in the CSS
-    -->
-    <div class="wrapper">
-      <div class="content" role="main">
-        <h1 class="title">Hello World!</h1>
-        <img
-          src="https://cdn.glitch.com/a9975ea6-8949-4bab-addb-8a95021dc2da%2Fillustration.svg?v=1618177344016"
-          class="illustration"
-          alt="Editor illustration"
-          title="Click the image!"
-        />
-        <div class="instructions">
-          <h2>Using this project</h2>
-          <p>
-            This is the Glitch <strong>Hello Website</strong> project. You can
-            use it to build your own site. Check out the code in the editor and open
-            the <span class="fileopener" data-file="TODO.md" data-line="0"
-              >TODO</span> for next steps!
-          </p>
-          <!--  🚧 TODO: ADD BUTTON HERE -->
-
-          <!-- Once you've added the button from TODO.md, click it in the page -->
-          <!-- Check out the function in script.js to see how it works -->
-        </div>
+  <section id="services" class="services">
+    <h2>Servicios</h2>
+    <div class="services-container">
+      <div class="service-item">
+        <h3>Paquetes de Viaje</h3>
+        <p>Explora nuestros paquetes diseñados para que vivas unas vacaciones inolvidables.</p>
+      </div>
+      <div class="service-item">
+        <h3>Reservas de Hoteles</h3>
+        <p>Te ofrecemos las mejores opciones de hoteles al mejor precio.</p>
+      </div>
+      <div class="service-item">
+        <h3>Excursiones y Tours</h3>
+        <p>Vive las mejores experiencias con nuestras excursiones y tours guiados.</p>
       </div>
     </div>
-    <!-- The footer holds our remix button — you can keep or delete it ✂ -->
-    <footer class="footer">
-      <div class="links"></div>
-      <a
-        class="btn--remix"
-        target="_top"
-        href="https://glitch.com/edit/#!/remix/glitch-hello-website"
-      >
-        <img
-          src="https://cdn.glitch.com/605e2a51-d45f-4d87-a285-9410ad350515%2FLogo_Color.svg?v=1618199565140"
-          alt=""
-        />
-        Remix on Glitch
-      </a>
-    </footer>
-  </body>
+  </section>
+
+  <section id="destinations" class="destinations">
+    <h2>Destinos Populares</h2>
+    <div class="carousel">
+      <div class="carousel-item">
+        <img src="https://via.placeholder.com/800x600?text=Destino+1" alt="Destino 1">
+        <div class="overlay">TOKYO</div>
+      </div>
+      <div class="carousel-item">
+        <img src="https://via.placeholder.com/800x600?text=Destino+2" alt="Destino 2">
+        <div class="overlay">ROMA</div>
+      </div>
+      <div class="carousel-item">
+        <img src="https://via.placeholder.com/800x600?text=Destino+3" alt="Destino 3">
+        <div class="overlay">PARIS</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="testimonials">
+    <h2>Testimonios</h2>
+    <p>Nuestros clientes nos recomiendan.</p>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contacta a un agente</h2>
+    <a href="#" class="cta-button">Reservar Ahora <i class="fas fa-plane"></i></a>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2024 Agencia de Viajes. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
 </html>
