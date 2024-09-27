@@ -55,6 +55,7 @@ body {
 
 .services-container {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 20px;
 }
@@ -66,6 +67,19 @@ body {
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
   max-width: 300px;
   text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.service-icon {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 20px;
+}
+
+.service-content {
+  text-align: center;
 }
 
 .destinations {
@@ -142,40 +156,49 @@ body {
 }
 
 .cta-button:hover {
-  background-color: #ffb3a7;
-}
-
-.cta-button i {
-  margin-left: 10px;
-  transition: transform 0.3s;
-}
-
-.cta-button:hover i {
-  transform: translateX(5px);
+  background-color: #ff847c;
 }
 
 .footer {
   padding: 20px;
-  background-color: #FF6F61;
+  background-color: #001F54;
   color: white;
   text-align: center;
 }
 
+.contact {
+  background: linear-gradient(45deg, #FF6F61, #FFB88C);
+  animation: gradient-animation 5s ease infinite;
+}
+
+@keyframes gradient-animation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
 @media (max-width: 768px) {
-  .services-container {
-    flex-direction: column;
-    gap: 30px;
-  }
-
-  .carousel-item img {
-    height: 250px;
-    object-fit: cover;
-  }
-
   .hero {
     height: 300px;
   }
 
+  .carousel-item img {
+    height: 300px;
+  }
+
+  .carousel-title {
+    font-size: 4em;
+  }
+  
+  .services-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .service-item {
+    max-width: 100%;
+  }
+  
   .testimonial-carousel {
     flex-direction: column;
   }

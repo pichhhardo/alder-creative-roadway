@@ -1,4 +1,3 @@
-// script.js
 $(document).ready(function(){
   $('.carousel').slick({
     dots: true,
