@@ -81,23 +81,23 @@ body {
     50%{background-position:100% 50%}
     100%{background-position:0% 50%}
 }
-.about {
-  padding: 10% 5%;
-  text-align: center;
-  color: #ffffff;
-}
 
 .services, .testimonials, .contact, .packages {
   padding: 60px 20px;
   text-align: center;
 }
 
-.about h2, .services h2, .testimonials h2, .contact h2, .packages h2 {
-  font-family: 'DM Serif Display', serif;
-  font-size: 2.5em;
-  margin-bottom: 40px;
+
+.contact h2{
+  padding-top: 20px;
+    padding-bottom: 10px;
+  text-align: center;
 }
 
+.contact p{
+  padding-bottom: 30px;
+  text-align: center;
+}
 
 .services-container {
   display: flex;
