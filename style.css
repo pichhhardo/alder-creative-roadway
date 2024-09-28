@@ -128,13 +128,13 @@ body {
 
 .carousel {
   position: relative;
-  height: 400px;
 }
 
 .carousel-item {
   position: relative;
   width: 100%;
   height: 500px;
+
 }
 
 .carousel-item img {
@@ -152,6 +152,11 @@ body {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
+}
+
+.destinations {
+  height: 100%;
+  width: 100%;
 }
 
 .overlay {
