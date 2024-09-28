@@ -57,11 +57,36 @@ body {
 }
 
 .about {
-  margin-top: 7%;
-  margin-bottom: 2%;
+    background: linear-gradient(270deg, #004aad, #00ad98, #ac00ad);
+    background-size: 600% 600%;
+
+    -webkit-animation: AnimationName 30s ease infinite;
+    -moz-animation: AnimationName 30s ease infinite;
+    animation: AnimationName 30s ease infinite;
 }
 
-.about, .services, .testimonials, .contact, .packages {
+@-webkit-keyframes AnimationName {
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+}
+@-moz-keyframes AnimationName {
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+}
+@keyframes AnimationName {
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+}
+.about {
+  padding: 10% 5%;
+  text-align: center;
+  color: #ffffff;
+}
+
+.services, .testimonials, .contact, .packages {
   padding: 60px 20px;
   text-align: center;
 }
@@ -127,7 +152,8 @@ body {
 }
 
 .carousel {
-  position: relative;
+  width: 100%; /* Asegura que el carrusel ocupe todo el ancho de la pantalla */
+  overflow: hidden; /* Asegura que el contenido no se desborde */
 }
 
 .carousel-item {
