@@ -151,22 +151,27 @@ body {
   text-align: justify;
 }
 
-.carousel {
-  width: 100%; /* Asegura que el carrusel ocupe todo el ancho de la pantalla */
+.destinations {
+  width: 100%; /* Asegura que la sección ocupe todo el ancho de la pantalla */
+  height: 700px; /* Establece la altura de la sección a 700px */
   overflow: hidden; /* Asegura que el contenido no se desborde */
+  position: relative; /* Permite el posicionamiento absoluto de los elementos hijos */
 }
 
 .carousel-item {
   position: relative;
   width: 100%;
-  height: 500px;
-
+  height: 100%; /* Ajusta la altura del carrusel para que se ajuste al contenedor de 700px */
+  display: flex;
+  justify-content: center;
+  align-items: center; /* Centra el contenido dentro del carrusel */
+  overflow: hidden;
 }
 
 .carousel-item img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: cover; /* Asegura que la imagen cubra el contenedor sin desbordarse */
 }
 
 .carousel-title {
@@ -178,11 +183,7 @@ body {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-}
-
-.destinations {
-  height: 100%;
-  width: 100%;
+  z-index: 2; /* Asegura que el título esté por encima del overlay */
 }
 
 .overlay {
@@ -191,7 +192,8 @@ body {
   left: 0;
   width: 100%;
   height: 100%;
-  background-color: rgba(0, 0, 0, 0.4);
+  background-color: rgba(0, 0, 0, 0.4); /* Filtro oscuro con opacidad del 40% */
+  z-index: 1; /* Coloca el overlay por debajo del título pero por encima de la imagen */
 }
 
 .cta-button {
